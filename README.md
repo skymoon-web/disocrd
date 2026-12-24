@@ -1,1 +1,1 @@
-# disocrd
+# disocrd.
